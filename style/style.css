@@ -1,0 +1,150 @@
+h3 {
+  color: rgba(230, 83, 60, 1);
+  font-family: Inter;
+  font-size: 2.25rem;
+  font-weight: 400;
+}
+.item {
+  text-decoration: none;
+  color: white;
+  padding: 5px;
+}
+.items {
+  list-style: none;
+}
+body {
+  background-color: black;
+}
+header {
+  background: linear-gradient(
+    180deg,
+    rgba(17.411699295043945, 17.411699295043945, 17.411699295043945, 1),
+    rgba(119.41169738769531, 119.41169738769531, 119.41169738769531, 0) 100%
+  );
+}
+nav {
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 200px 200px;
+}
+ul {
+  display: flex;
+  gap: 50px;
+  margin-top: 50px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 39px;
+  padding: 14px 3px 3px 14px;
+}
+.item-1 {
+  text-decoration: none;
+  color: white;
+  border: 1px solid rgba(230, 83, 60, 1);
+  border-radius: 70px;
+  width: 92px;
+  background-color: rgba(230, 83, 60, 1);
+  padding: 10px;
+}
+h1 {
+  color: white;
+  font-size: 4.875rem;
+  font-weight: 400;
+}
+p {
+  color: rgba(255, 255, 255, 0.5);
+  font-family: Inter;
+  font-size: 1rem;
+  font-weight: 400;
+}
+.join {
+  width: 224px;
+  height: 54px;
+  border-radius: 42px;
+  background: rgba(230, 83, 60, 1);
+  color: white;
+}
+.download {
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 1);
+  border-radius: 42px;
+  width: 224px;
+  height: 54px;
+  background-color: black;
+  color: white;
+}
+.img-1 {
+  width: 349px;
+}
+.part-1 {
+  display: flex;
+  gap: 567px;
+}
+.header {
+  margin-left: 190px;
+}
+.h1 {
+  font-size: 48px;
+}
+.card-1 {
+  text-align: center;
+}
+h4 {
+  color: white;
+  font-size: 18px;
+}
+.images {
+  border-radius: 100px;
+}
+.part-3 {
+  display: flex;
+  gap: 100px;
+  justify-content: center;
+  text-align: center;
+}
+.i {
+  width: 366px;
+  height: 312px;
+  border-radius: 50px;
+}
+
+.part-5 {
+  background-color: rgba(34, 34, 34, 1);
+  display: flex;
+  justify-content: center;
+  margin: 50px 450px 50px 450px;
+  gap: 165px;
+  border-radius: 50px;
+  padding: 10px;
+}
+.part-6 {
+  margin: 100px 584.5px 100px;
+}
+@media screen and (max-width: 576px) {
+  .part-1,
+  nav,
+  .part-3,
+  .part-5 {
+    flex-direction: column;
+  }
+  ul {
+    overflow: hidden;
+  }
+  nav {
+    margin: 0px;
+  }
+  .header {
+    margin: 0px;
+  }
+  .part-1 {
+    gap: 20px;
+  }
+  h3 {
+    font-size: 1rem;
+  }
+  .part-5 {
+    margin: 5px;
+    gap: 10px;
+  }
+  .part-6 {
+    margin: 20px 10px 20px;
+  }
+}
